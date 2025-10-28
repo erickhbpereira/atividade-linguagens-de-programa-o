@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linguagens de Programação</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f0f2f5;
+      color: #333;
+    }
+    header {
+      background-color: #005baa;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .language {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgb(0 0 0 / 0.1);
+      margin-bottom: 2rem;
+      padding: 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+    .language img {
+      max-width: 100px;
+      max-height: 100px;
+      object-fit: contain;
+    }
+    .content {
+      flex: 1;
+      min-width: 280px;
+    }
+    h2 {
+      margin-top: 0;
+      color: #005baa;
+    }
+    pre {
+      background: #eeeeee;
+      padding: 0.5rem;
+      border-radius: 4px;
+      overflow-x: auto;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      .language {
+        flex-direction: column;
+        align-items: center;
+      }
+      .content {
+        min-width: auto;
+      }
+      .language img {
+        max-width: 80px;
+        max-height: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Linguagens de Programação</h1>
+  <p>Exemplo simples com HTML, CSS e JavaScript</p>
+</header>
+
+<main>
+
+  <section class="language" id="javascript">
+    <img src="javascript.png" alt="JavaScript Logo" />
+    <div class="content">
+      <h2>JavaScript</h2>
+      <p><strong>Origem:</strong> Criada em 1995 por Brendan Eich para tornar as páginas web interativas.</p>
+      <p><strong>Usos:</strong> Desenvolvimento web, front-end, back-end (Node.js), apps móveis, jogos.</p>
+      <p><strong>Exemplo "Olá, Mundo":</strong></p>
+      <pre><code>console.log("Olá, Mundo");</code></pre>
+    </div>
+  </section>
+
+  <section class="language" id="python">
+    <img src="python.png" alt="Python Logo" />
+    <div class="content">
+      <h2>Python</h2>
+      <p><strong>Origem:</strong> Criada em 1991 por Guido van Rossum, famosa pela simplicidade e legibilidade.</p>
+      <p><strong>Usos:</strong> Desenvolvimento web, ciência de dados, IA, automação, scripts.</p>
+      <p><strong>Exemplo "Olá, Mundo":</strong></p>
+      <pre><code>print("Olá, Mundo")</code></pre>
+    </div>
+  </section>
+
+  <section class="language" id="csharp">
+    <img src="c#2.webp" alt="C# Logo" />
+    <div class="content">
+      <h2>C#</h2>
+      <p><strong>Origem:</strong> Desenvolvida pela Microsoft em 2000 como parte do .NET Framework.</p>
+      <p><strong>Usos:</strong> Aplicações desktop, web, jogos com Unity, desenvolvimento corporativo.</p>
+      <p><strong>Exemplo "Olá, Mundo":</strong></p>
+      <pre><code>using System;
+class Program {
+  static void Main() {
+    Console.WriteLine("Olá, Mundo");
+  }
+}</code></pre>
+    </div>
+  </section>
+
+  <section class="language" id="java">
+    <img src="java.png" alt="Java Logo" />
+    <div class="content">
+      <h2>Java</h2>
+      <p><strong>Origem:</strong> Criada pela Sun Microsystems em 1995, famosa por portabilidade "Write Once, Run Anywhere".</p>
+      <p><strong>Usos:</strong> Aplicações corporativas, web, Android, sistemas embarcados.</p>
+      <p><strong>Exemplo "Olá, Mundo":</strong></p>
+      <pre><code>public class OlaMundo {
+  public static void main(String[] args) {
+    System.out.println("Olá, Mundo");
+  }
+}</code></pre>
+    </div>
+  </section>
+
+  <section class="language" id="cpp">
+    <img src="c++.png" alt="C++ Logo" />
+    <div class="content">
+      <h2>C++</h2>
+      <p><strong>Origem:</strong> Desenvolvida por Bjarne Stroustrup em 1983 como extensão do C.</p>
+      <p><strong>Usos:</strong> Sistemas operacionais, jogos, sistemas embarcados, aplicações de alto desempenho.</p>
+      <p><strong>Exemplo "Olá, Mundo":</strong></p>
+      <pre><code>#include &lt;iostream&gt;
+int main() {
+  std::cout &lt;&lt; "Olá, Mundo" &lt;&lt; std::endl;
+  return 0;
+}</code></pre>
+    </div>
+  </section>
+
+  <section class="language" id="assembly">
+    <img src="assembly.jpg" alt="Assembly Logo" />
+    <div class="content">
+      <h2>Assembly</h2>
+      <p><strong>Origem:</strong> Linguagem de baixo nível, próxima ao código de máquina, usada desde os primeiros computadores.</p>
+      <p><strong>Usos:</strong> Programação de sistemas, drivers, firmware, otimização extrema.</p>
+      <p><strong>Exemplo "Olá, Mundo" (x86 NASM):</strong></p>
+      <pre><code>section .data
+msg db 'Olá, Mundo',0
+
+section .text
+global _start
+
+_start:
+  mov edx,9
+  mov ecx,msg
+  mov ebx,1
+  mov eax,4
+  int 0x80
+
+  mov eax,1
+  int 0x80
+</code></pre>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
